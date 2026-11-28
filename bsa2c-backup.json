@@ -1,0 +1,619 @@
+{
+  "settings": {
+    "pageTitle": "BSA 2C",
+    "subtitle": "Grades Portal",
+    "sectionLabel": "Bachelor of Science in Accountancy · Section 2C",
+    "passingGrade": 3,
+    "showHonors": true,
+    "adminPassword": "admin2c"
+  },
+  "students": [
+    {
+      "id": "2024-0001",
+      "name": "Alexander A. Azarce",
+      "no": "2026-001",
+      "pin": "1234",
+      "subjects": [
+        {
+          "code": "ACCT 101",
+          "title": "Fundamentals of Accounting 1",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1.25
+        },
+        {
+          "code": "MATH 101",
+          "title": "Business Mathematics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1.5
+        },
+        {
+          "code": "ENGL 101",
+          "title": "Purposive Communication",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1.25
+        },
+        {
+          "code": "ECON 101",
+          "title": "Microeconomics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1.75
+        },
+        {
+          "code": "ACCT 102",
+          "title": "Fundamentals of Accounting 2",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 1.5
+        },
+        {
+          "code": "BLAW 101",
+          "title": "Law on Obligations and Contracts",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 1.5
+        },
+        {
+          "code": "MGMT 101",
+          "title": "Principles of Management",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 1.75
+        },
+        {
+          "code": "STAT 101",
+          "title": "Business Statistics",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 1.25
+        },
+        {
+          "code": "ACCT 201",
+          "title": "Intermediate Accounting 1",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 1.75
+        },
+        {
+          "code": "ACCT 202",
+          "title": "Cost Accounting",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 2
+        },
+        {
+          "code": "TAXN 201",
+          "title": "Income Taxation",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 1.5
+        },
+        {
+          "code": "BLAW 201",
+          "title": "Partnership and Corporation Law",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 1.75
+        },
+        {
+          "code": "ACCT 203",
+          "title": "Intermediate Accounting 2",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": 1.5
+        },
+        {
+          "code": "ACCT 204",
+          "title": "Management Advisory Services",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "AIS 201",
+          "title": "Accounting Information Systems",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "FIN 201",
+          "title": "Financial Management",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        }
+      ]
+    },
+    {
+      "id": "2024-0002",
+      "name": "Maria Santos (SAMPLE)",
+      "no": "2024-0002",
+      "pin": "2222",
+      "subjects": [
+        {
+          "code": "ACCT 101",
+          "title": "Fundamentals of Accounting 1",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2
+        },
+        {
+          "code": "MATH 101",
+          "title": "Business Mathematics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2.25
+        },
+        {
+          "code": "ENGL 101",
+          "title": "Purposive Communication",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1.75
+        },
+        {
+          "code": "ECON 101",
+          "title": "Microeconomics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2.5
+        },
+        {
+          "code": "ACCT 102",
+          "title": "Fundamentals of Accounting 2",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2.25
+        },
+        {
+          "code": "BLAW 101",
+          "title": "Law on Obligations and Contracts",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2
+        },
+        {
+          "code": "MGMT 101",
+          "title": "Principles of Management",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2.5
+        },
+        {
+          "code": "STAT 101",
+          "title": "Business Statistics",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2
+        },
+        {
+          "code": "ACCT 201",
+          "title": "Intermediate Accounting 1",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 2.75
+        },
+        {
+          "code": "ACCT 202",
+          "title": "Cost Accounting",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 3
+        },
+        {
+          "code": "TAXN 201",
+          "title": "Income Taxation",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 2.25
+        },
+        {
+          "code": "BLAW 201",
+          "title": "Partnership and Corporation Law",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": "INC"
+        },
+        {
+          "code": "ACCT 203",
+          "title": "Intermediate Accounting 2",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "ACCT 204",
+          "title": "Management Advisory Services",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "AIS 201",
+          "title": "Accounting Information Systems",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "FIN 201",
+          "title": "Financial Management",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        }
+      ]
+    },
+    {
+      "id": "2024-0003",
+      "name": "Ana Reyes (SAMPLE)",
+      "no": "2024-0003",
+      "pin": "3333",
+      "subjects": [
+        {
+          "code": "ACCT 101",
+          "title": "Fundamentals of Accounting 1",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1
+        },
+        {
+          "code": "MATH 101",
+          "title": "Business Mathematics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1.25
+        },
+        {
+          "code": "ENGL 101",
+          "title": "Purposive Communication",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1
+        },
+        {
+          "code": "ECON 101",
+          "title": "Microeconomics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 1.5
+        },
+        {
+          "code": "ACCT 102",
+          "title": "Fundamentals of Accounting 2",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 1.25
+        },
+        {
+          "code": "BLAW 101",
+          "title": "Law on Obligations and Contracts",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 1
+        },
+        {
+          "code": "MGMT 101",
+          "title": "Principles of Management",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 1.25
+        },
+        {
+          "code": "STAT 101",
+          "title": "Business Statistics",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 1.5
+        },
+        {
+          "code": "ACCT 201",
+          "title": "Intermediate Accounting 1",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 1.25
+        },
+        {
+          "code": "ACCT 202",
+          "title": "Cost Accounting",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 1.5
+        },
+        {
+          "code": "TAXN 201",
+          "title": "Income Taxation",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 1.25
+        },
+        {
+          "code": "BLAW 201",
+          "title": "Partnership and Corporation Law",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 1
+        },
+        {
+          "code": "ACCT 203",
+          "title": "Intermediate Accounting 2",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "ACCT 204",
+          "title": "Management Advisory Services",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "AIS 201",
+          "title": "Accounting Information Systems",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "FIN 201",
+          "title": "Financial Management",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        }
+      ]
+    },
+    {
+      "id": "2024-0004",
+      "name": "Paolo Garcia (SAMPLE)",
+      "no": "2024-0004",
+      "pin": "4444",
+      "subjects": [
+        {
+          "code": "ACCT 101",
+          "title": "Fundamentals of Accounting 1",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 3
+        },
+        {
+          "code": "MATH 101",
+          "title": "Business Mathematics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2.75
+        },
+        {
+          "code": "ENGL 101",
+          "title": "Purposive Communication",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 3
+        },
+        {
+          "code": "ECON 101",
+          "title": "Microeconomics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2.5
+        },
+        {
+          "code": "ACCT 102",
+          "title": "Fundamentals of Accounting 2",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 5
+        },
+        {
+          "code": "BLAW 101",
+          "title": "Law on Obligations and Contracts",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2.75
+        },
+        {
+          "code": "MGMT 101",
+          "title": "Principles of Management",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 3
+        },
+        {
+          "code": "STAT 101",
+          "title": "Business Statistics",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2.5
+        },
+        {
+          "code": "ACCT 201",
+          "title": "Intermediate Accounting 1",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 3
+        },
+        {
+          "code": "ACCT 202",
+          "title": "Cost Accounting",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": "DRP"
+        },
+        {
+          "code": "TAXN 201",
+          "title": "Income Taxation",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 2.75
+        },
+        {
+          "code": "BLAW 201",
+          "title": "Partnership and Corporation Law",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 3
+        },
+        {
+          "code": "ACCT 203",
+          "title": "Intermediate Accounting 2",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "ACCT 204",
+          "title": "Management Advisory Services",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "AIS 201",
+          "title": "Accounting Information Systems",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "FIN 201",
+          "title": "Financial Management",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        }
+      ]
+    },
+    {
+      "id": "2024-0005",
+      "name": "Lea Mendoza (SAMPLE)",
+      "no": "2024-0005",
+      "pin": "5555",
+      "subjects": [
+        {
+          "code": "ACCT 101",
+          "title": "Fundamentals of Accounting 1",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2.5
+        },
+        {
+          "code": "MATH 101",
+          "title": "Business Mathematics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2
+        },
+        {
+          "code": "ENGL 101",
+          "title": "Purposive Communication",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2.25
+        },
+        {
+          "code": "ECON 101",
+          "title": "Microeconomics",
+          "units": 3,
+          "term": "1st Year – 1st Sem",
+          "grade": 2
+        },
+        {
+          "code": "ACCT 102",
+          "title": "Fundamentals of Accounting 2",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2
+        },
+        {
+          "code": "BLAW 101",
+          "title": "Law on Obligations and Contracts",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2.25
+        },
+        {
+          "code": "MGMT 101",
+          "title": "Principles of Management",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2
+        },
+        {
+          "code": "STAT 101",
+          "title": "Business Statistics",
+          "units": 3,
+          "term": "1st Year – 2nd Sem",
+          "grade": 2.5
+        },
+        {
+          "code": "ACCT 201",
+          "title": "Intermediate Accounting 1",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 2.25
+        },
+        {
+          "code": "ACCT 202",
+          "title": "Cost Accounting",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 2.5
+        },
+        {
+          "code": "TAXN 201",
+          "title": "Income Taxation",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 2
+        },
+        {
+          "code": "BLAW 201",
+          "title": "Partnership and Corporation Law",
+          "units": 3,
+          "term": "2nd Year – 1st Sem",
+          "grade": 2.25
+        },
+        {
+          "code": "ACCT 203",
+          "title": "Intermediate Accounting 2",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "ACCT 204",
+          "title": "Management Advisory Services",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "AIS 201",
+          "title": "Accounting Information Systems",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        },
+        {
+          "code": "FIN 201",
+          "title": "Financial Management",
+          "units": 3,
+          "term": "2nd Year – 2nd Sem",
+          "grade": ""
+        }
+      ]
+    },
+    {
+      "id": "pdbqjaj",
+      "name": "New Student",
+      "no": "NEW-6",
+      "pin": "0000",
+      "subjects": []
+    }
+  ]
+}
